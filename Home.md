@@ -1,7 +1,7 @@
 # O projekcie
 
 ## Tytuł aplikacji
-Coocking Book
+Książka kucharska
 ## Rodzaj aplikacji
 aplikacja webowa
 ## Technologia wykonania
