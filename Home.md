@@ -13,8 +13,8 @@ GlasFish Server 4.1.1
 ## Wykorzystywana baza danych
 MySQL 5.5
 ## Realizujący projekt
-Rafał Klonowski - CEO, zastępca CTO, programista
-Dominik Maciejak - CTO, zastępca CEO, programista
+Rafał Klonowski - CEO, zastępca CTO, programista.
+Dominik Maciejak - CTO, zastępca CEO, programista.
 ## Podstawowe funkcje aplikacji:
 * Funkcja rejestracji/logowania/wylogowania użytkownika
 * 3 Rangi użytkowników : administrator,moderator,użytkownik
