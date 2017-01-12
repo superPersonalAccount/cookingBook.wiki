@@ -5,7 +5,7 @@ Książka kucharska - CookingBook
 ## Rodzaj aplikacji
 Aplikacja webowa
 ## Technologia wykonania
-Java EE 7
+Java EE 7, HTML5, CSS
 ## Wykorzystywane środowisko programistyczne
 NetBeans IDE 8.2
 ## Wykorzystywany serwer aplikacji
