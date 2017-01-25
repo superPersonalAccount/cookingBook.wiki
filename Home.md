@@ -5,9 +5,9 @@ Książka kucharska - CookingBook
 ## Rodzaj aplikacji
 Aplikacja webowa
 ## Technologia wykonania
-Java EE 7, HTML5, CSS
+Java EE 7, HTML5, Vaadin Designer 1.2.0
 ## Wykorzystywane środowisko programistyczne
-NetBeans IDE 8.2
+IntelliJ IDEA 2016.3.3
 ## Wykorzystywany serwer aplikacji
 GlasFish Server 4.1.1
 ## Wykorzystywana baza danych
